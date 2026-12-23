@@ -1,10 +1,14 @@
 # FlipperJammer Suite
 
+> ***The Anatomy of Interference.***
+
 [![CI](https://github.com/G4MEOVER18/FlipperJammer/actions/workflows/flipper-fap.yml/badge.svg)](https://github.com/G4MEOVER18/FlipperJammer/actions/workflows/flipper-fap.yml)
 
 8-Modul Jammer-App für Flipper Zero (Momentum Firmware, API 87.1).
 
 ## Module
+
+> *When Signals Collide.*
 
 | Modul | Was es macht | Modul-Hardware |
 |---|---|---|
@@ -224,3 +228,7 @@ BTC: 39vZWmnUwDReQ15BwqQXzyqVQ6U8LardEf
 *Teil der G4MEOVER Security Toolchain · [github.com/G4MEOVER18](https://github.com/G4MEOVER18)*
 
 Built by **[G4MEOVER18](https://github.com/G4MEOVER18)** • 2026
+
+---
+
+<p align="center"><em>Understanding the Fragility of Communication.</em></p>
